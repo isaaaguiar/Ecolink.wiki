@@ -1,4 +1,5 @@
 O EcoLink é uma plataforma digital que conecta motoristas de veículos elétricos a pontos de recarga confiáveis, ele reúne localização, tipo de plugue, disponibilidade e status dos carregadores em tempo real.
+
 A proposta surge da falta de informações centralizadas no Brasil, que gera insegurança e dificulta viagens, a plataforma também permite avaliações dos usuários e apoio ao planejamento de rotas.
 O EcoLink promove mobilidade sustentável e incentiva o uso de energia limpa.
 A justificativa destaca a necessidade de acesso fácil e confiável aos postos de recarga.
